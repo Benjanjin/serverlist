@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minelist · Minecraft Server List CMS</title>
+  <!-- Tailwind + custom style -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    body { background: #0b0f1a; font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    .bg-mine { background: #141a26; }
+    .bg-card { background: #1c2433; }
+    .border-mine { border-color: #2e3a4f; }
+    .glow-gold { text-shadow: 0 0 12px rgba(255,215,0,0.3); }
+    .gradient-gold { background: linear-gradient(145deg, #f7c948, #f0b22a); }
+    .btn-gold { background: #f7c948; color: #0b0f1a; font-weight: 600; transition: 0.2s; }
+    .btn-gold:hover { background: #f0b22a; transform: scale(1.02); box-shadow: 0 8px 20px rgba(247,201,72,0.25); }
+    .text-gold { color: #f7c948; }
+    .border-gold { border-color: #f7c948; }
+    .server-card { transition: all 0.2s; border: 1px solid #2e3a4f; }
+    .server-card:hover { border-color: #f7c948; box-shadow: 0 8px 30px rgba(247,201,72,0.08); }
+    .badge-pro { background: #f7c948; color: #0b0f1a; font-weight: 700; padding: 2px 12px; border-radius: 999px; font-size: 0.65rem; letter-spacing: 0.5px; }
+    .badge-sponsored { background: #2a7de1; color: white; font-weight: 600; padding: 2px 14px; border-radius: 999px; font-size: 0.6rem; letter-spacing: 0.3px; }
+    .feature-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 1rem; }
+    .feature-icon { color: #f7c948; font-size: 1.4rem; width: 2.2rem; }
+    .section-title { border-left: 4px solid #f7c948; padding-left: 1rem; }
+    .pill-tag { background: #1f2a3b; padding: 0.2rem 1rem; border-radius: 999px; font-size: 0.75rem; color: #b0c4de; }
+    .mockup-border { border: 1px solid #2e3a4f; border-radius: 20px; overflow: hidden; }
+    .bg-dark-card { background: #131b26; }
+  </style>
+</head>
+<body class="text-gray-200 antialiased">
+
+  <!-- NAV -->
+  <nav class="bg-mine border-b border-mine sticky top-0 z-50 backdrop-blur-sm bg-opacity-90">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+      <div class="flex items-center gap-2">
+        <span class="text-2xl font-bold text-white tracking-tight"><i class="fas fa-cubes text-gold mr-2"></i>Minelist</span>
+        <span class="text-xs bg-gray-700 text-gray-300 px-2 py-0.5 rounded-full">v1.4</span>
+      </div>
+      <div class="hidden md:flex items-center gap-6 text-sm font-medium">
+        <a href="#" class="hover:text-gold transition">Features</a>
+        <a href="#" class="hover:text-gold transition">Demo</a>
+        <a href="#" class="hover:text-gold transition">Docs</a>
+        <a href="#" class="hover:text-gold transition"><i class="fab fa-discord"></i> Support</a>
+        <a href="#" class="btn-gold px-4 py-2 rounded-full text-xs shadow-lg">Buy Script</a>
+      </div>
+      <div class="md:hidden">
+        <i class="fas fa-bars text-xl"></i>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <div class="flex flex-wrap gap-2 mb-4">
+          <span class="pill-tag"><i class="fas fa-code text-gold mr-1"></i> PHP 8.3</span>
+          <span class="pill-tag"><i class="fas fa-database text-gold mr-1"></i> MySQL</span>
+          <span class="pill-tag"><i class="fas fa-rocket text-gold mr-1"></i> Cronjobs</span>
+          <span class="pill-tag"><i class="fas fa-shield-alt text-gold mr-1"></i> SEO-ready</span>
+        </div>
+        <h1 class="text-4xl md:text-6xl font-extrabold leading-tight text-white">
+          Minecraft <span class="text-gold glow-gold">Server List</span> CMS
+        </h1>
+        <p class="text-gray-400 text-lg mt-4 max-w-lg">
+          Complete, production-ready platform. Launch, monetize, and grow your own Minecraft server list website — out of the box.
+        </p>
+        <div class="flex flex-wrap gap-4 mt-6">
+          <a href="#" class="btn-gold px-8 py-3 rounded-full text-sm shadow-xl"><i class="fas fa-shopping-cart mr-2"></i> Buy Script</a>
+          <a href="#" class="border border-gray-600 hover:border-gold px-8 py-3 rounded-full text-sm transition"><i class="fas fa-play-circle mr-2"></i> Live Demo</a>
+          <a href="#" class="text-gold hover:underline flex items-center gap-1"><i class="fab fa-discord"></i> Discord</a>
+        </div>
+        <div class="flex gap-6 mt-8 text-sm text-gray-400">
+          <span><i class="fas fa-check-circle text-gold mr-1"></i> 39+ gamemodes</span>
+          <span><i class="fas fa-check-circle text-gold mr-1"></i> Java + Bedrock</span>
+          <span><i class="fas fa-check-circle text-gold mr-1"></i> PayPal ready</span>
+        </div>
+      </div>
+      <div class="mockup-border bg-dark-card p-2 shadow-2xl">
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='380' viewBox='0 0 600 380'%3E%3Crect width='600' height='380' fill='%23131b26'/%3E%3Crect x='20' y='20' width='560' height='40' rx='8' fill='%231f2a3b'/%3E%3Ccircle cx='50' cy='40' r='10' fill='%23f7c948'/%3E%3Crect x='80' y='30' width='200' height='20' rx='4' fill='%233a4a62'/%3E%3Crect x='20' y='80' width='120' height='180' rx='8' fill='%231f2a3b'/%3E%3Crect x='160' y='80' width='400' height='180' rx='8' fill='%231f2a3b'/%3E%3Crect x='180' y='100' width='360' height='16' rx='4' fill='%233a4a62'/%3E%3Crect x='180' y='130' width='300' height='12' rx='4' fill='%232e3a4f'/%3E%3Crect x='180' y='155' width='200' height='10' rx='4' fill='%232e3a4f'/%3E%3Crect x='20' y='280' width='560' height='40' rx='8' fill='%231f2a3b'/%3E%3Crect x='40' y='295' width='100' height='12' rx='4' fill='%23f7c948'/%3E%3Crect x='160' y='295' width='200' height='12' rx='4' fill='%233a4a62'/%3E%3C/svg%3E" alt="Minelist dashboard preview" class="w-full rounded-lg">
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES GRID -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-mine">
+    <div class="flex items-center gap-4 mb-8">
+      <i class="fas fa-star text-gold text-2xl"></i>
+      <h2 class="text-3xl font-bold text-white">Complete <span class="text-gold">Minecraft Server List</span> CMS</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-card p-6 rounded-2xl server-card"><i class="fas fa-server text-gold text-3xl mb-3"></i><h3 class="text-xl font-semibold">Java + Bedrock Ping</h3><p class="text-gray-400 text-sm mt-2">Automatic status & uptime checks with cronjobs. Fallback API support.</p></div>
+      <div class="bg-card p-6 rounded-2xl server-card"><i class="fas fa-trophy text-gold text-3xl mb-3"></i><h3 class="text-xl font-semibold">Advanced Ranking</h3><p class="text-gray-400 text-sm mt-2">Votes, players, uptime — dynamic ranking with historical snapshots.</p></div>
+      <div class="bg-card p-6 rounded-2xl server-card"><i class="fas fa-coins text-gold text-3xl mb-3"></i><h3 class="text-xl font-semibold">Monetization</h3><p class="text-gray-400 text-sm mt-2">Pro listings, sponsored slots, PayPal integration. Full admin control.</p></div>
+      <div class="bg-card p-6 rounded-2xl server-card"><i class="fas fa-chart-line text-gold text-3xl mb-3"></i><h3 class="text-xl font-semibold">Analytics & Stats</h3><p class="text-gray-400 text-sm mt-2">Global stats, server charts, player history, vote tracking.</p></div>
+      <div class="bg-card p-6 rounded-2xl server-card"><i class="fas fa-search text-gold text-3xl mb-3"></i><h3 class="text-xl font-semibold">Advanced Search</h3><p class="text-gray-400 text-sm mt-2">Filter by gamemode, version, country. Full-text search with filters.</p></div>
+      <div class="bg-card p-6 rounded-2xl server-card"><i class="fas fa-shield-alt text-gold text-3xl mb-3"></i><h3 class="text-xl font-semibold">Security & Auth</h3><p class="text-gray-400 text-sm mt-2">Google/Discord login, CSRF, XSS protection, Cloudflare Turnstile.</p></div>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHTS + SHOWCASE -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-mine">
+    <h2 class="text-3xl font-bold text-white mb-6 section-title">Highlights &amp; Showcase</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+      <div class="bg-card p-6 rounded-2xl server-card">
+        <div class="flex items-center gap-3 mb-2"><i class="fas fa-credit-card text-gold"></i><span class="font-bold">PayPal Integration</span></div>
+        <p class="text-gray-400 text-sm">Smooth payments for Pro subscriptions and sponsored slots. Admin dashboard for manual grants.</p>
+        <div class="flex flex-wrap gap-2 mt-3"><span class="pill-tag">Pro</span><span class="pill-tag">Sponsored</span></div>
+      </div>
+      <div class="bg-card p-6 rounded-2xl server-card">
+        <div class="flex items-center gap-3 mb-2"><i class="fas fa-users-cog text-gold"></i><span class="font-bold">Owner Dashboard</span></div>
+        <p class="text-gray-400 text-sm">Server owners manage listings, view analytics, remove reviews, customize slugs &amp; banners.</p>
+      </div>
+      <div class="bg-card p-6 rounded-2xl server-card">
+        <div class="flex items-center gap-3 mb-2"><i class="fas fa-newspaper text-gold"></i><span class="font-bold">Blog CMS + Tags</span></div>
+        <p class="text-gray-400 text-sm">Publish guides, news, tutorials. WYSIWYG editor, taxonomy system for structured content.</p>
+      </div>
+      <div class="bg-card p-6 rounded-2xl server-card">
+        <div class="flex items-center gap-3 mb-2"><i class="fas fa-code-branch text-gold"></i><span class="font-bold">REST API</span></div>
+        <p class="text-gray-400 text-sm">Generate API keys, create servers via API, retrieve gamemodes/versions/countries.</p>
+      </div>
+    </div>
+    <!-- mockup cards -->
+    <div class="grid md:grid-cols-3 gap-4 mt-8">
+      <div class="bg-dark-card p-4 rounded-xl border border-mine text-center"><i class="fas fa-server text-3xl text-gold"></i><p class="text-xs text-gray-400 mt-1">Server page with reviews</p></div>
+      <div class="bg-dark-card p-4 rounded-xl border border-mine text-center"><i class="fas fa-vote-yea text-3xl text-gold"></i><p class="text-xs text-gray-400 mt-1">Vote & top voters</p></div>
+      <div class="bg-dark-card p-4 rounded-xl border border-mine text-center"><i class="fas fa-chart-pie text-3xl text-gold"></i><p class="text-xs text-gray-400 mt-1">Global stats & charts</p></div>
+    </div>
+  </section>
+
+  <!-- MONETIZATION + ADMIN -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-mine">
+    <div class="grid md:grid-cols-2 gap-12">
+      <div>
+        <h3 class="text-2xl font-bold text-white flex items-center gap-2"><i class="fas fa-gem text-gold"></i> Monetization</h3>
+        <ul class="mt-4 space-y-3 text-gray-300">
+          <li><i class="fas fa-crown text-gold w-6"></i> <strong>Minelist Pro</strong> — premium listings with gold badge, custom banner, review control, analytics.</li>
+          <li><i class="fas fa-bolt text-gold w-6"></i> <strong>Sponsored Slots</strong> — global or category-targeted featured ads. Admin & owner management.</li>
+          <li><i class="fas fa-paypal text-gold w-6"></i> <strong>PayPal integration</strong> — subscription & one-time payments.</li>
+        </ul>
+        <div class="mt-6 bg-card p-4 rounded-xl border border-mine"><span class="badge-pro">PRO</span><span class="badge-sponsored ml-2">SPONSORED</span><p class="text-xs text-gray-400 mt-2">Full control over revenue, no vendor lock-in.</p></div>
+      </div>
+      <div>
+        <h3 class="text-2xl font-bold text-white flex items-center gap-2"><i class="fas fa-tachometer-alt text-gold"></i> Admin Panel</h3>
+        <ul class="mt-4 space-y-2 text-gray-300 text-sm">
+          <li><i class="fas fa-check-circle text-gold w-5"></i> Dashboard KPIs: users, servers, online/offline</li>
+          <li><i class="fas fa-check-circle text-gold w-5"></i> Manage servers, realms, claims, reports</li>
+          <li><i class="fas fa-check-circle text-gold w-5"></i> Gamemodes, versions, countries — SEO content editor</li>
+          <li><i class="fas fa-check-circle text-gold w-5"></i> Blog CMS, tags, API key management</li>
+          <li><i class="fas fa-check-circle text-gold w-5"></i> Settings: OAuth (Google/Discord), Turnstile</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- TECHNICAL + REQUIREMENTS -->
+  <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 border-t border-mine">
+    <div class="grid md:grid-cols-2 gap-8">
+      <div>
+        <h3 class="text-2xl font-bold text-white"><i class="fas fa-microchip text-gold mr-2"></i> Tech Stack</h3>
+        <ul class="mt-3 space-y-2 text-sm text-gray-300">
+          <li><i class="fas fa-check text-gold w-5"></i> PHP 7.4+ (8.x recommended) · MySQL 5.7+</li>
+          <li><i class="fas fa-check text-gold w-5"></i> Apache / Nginx / OpenLiteSpeed</li>
+          <li><i class="fas fa-check text-gold w-5"></i> Extensions: PDO, mbstring, fileinfo, openssl, sockets</li>
+          <li><i class="fas fa-check text-gold w-5"></i> Cronjobs for pings & rank snapshots</li>
+          <li><i class="fas fa-check text-gold w-5"></i> No Composer / npm build required</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="text-2xl font-bold text-white"><i class="fas fa-shield-alt text-gold mr-2"></i> Security & SEO</h3>
+        <ul class="mt-3 space-y-2 text-sm text-gray-300">
+          <li><i class="fas fa-lock text-gold w-5"></i> CSRF tokens, PDO prepared, XSS sanitization</li>
+          <li><i class="fas fa-robot text-gold w-5"></i> Cloudflare Turnstile captcha</li>
+          <li><i class="fas fa-sitemap text-gold w-5"></i> Clean URLs, meta tags, Open Graph, XML sitemap</li>
+          <li><i class="fas fa-google text-gold w-5"></i> Google & Discord OAuth</li>
+        </ul>
+      </div>
+    </div>
+    <div class="mt-8 bg-card p-6 rounded-2xl border border-mine text-center">
+      <p class="text-gray-300"><i class="fas fa-download text-gold mr-2"></i> <strong>Buy Minelist v1.4</strong> — Complete self-hosted Minecraft server list CMS. <span class="text-gold font-semibold">Demo &amp; Discord support included.</span></p>
+      <div class="flex justify-center gap-4 mt-4">
+        <a href="#" class="btn-gold px-8 py-2 rounded-full text-sm"><i class="fas fa-shopping-cart mr-2"></i> Purchase</a>
+        <a href="#" class="border border-gray-500 hover:border-gold px-8 py-2 rounded-full text-sm transition">Live Demo</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-mine bg-mine py-8 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center text-gray-400 text-sm">
+      <div><i class="fas fa-cubes text-gold mr-1"></i> Minelist v1.4 · Minecraft Server List CMS</div>
+      <div class="flex gap-4 mt-2 md:mt-0">
+        <a href="#" class="hover:text-gold"><i class="fab fa-discord"></i></a>
+        <a href="#" class="hover:text-gold"><i class="fab fa-github"></i></a>
+        <a href="#" class="hover:text-gold"><i class="fas fa-envelope"></i></a>
+      </div>
+      <div class="text-xs">PHP 8.3 · MySQL · SEO-first · Self-hosted</div>
+    </div>
+  </footer>
+
+</body>
+</html>
